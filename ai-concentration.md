@@ -3,7 +3,6 @@ layout: default
 title: AI Concentration
 parent: Programs
 nav_order: 5
-summary: "The AI concentration under the BA and BS in Computer Science."
 ---
 
 # Artificial Intelligence Concentration

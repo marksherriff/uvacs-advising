@@ -3,7 +3,6 @@ layout: default
 title: Transferring Courses
 parent: Courses and Credit
 nav_order: 2
-summary: "Transferring courses to UVA and how they count."
 ---
 
 # Transferring Courses to UVA

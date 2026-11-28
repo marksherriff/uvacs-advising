@@ -5,11 +5,17 @@ nav_order: 3
 has_children: true
 ---
 
-# Course Information
+# Courses and Credit
 {: .no_toc }
 
 1. TOC
 {:toc}
+
+## Special Topics Courses
+
+Special topics courses being offered (see [Special Topics]({{ site.baseurl }}/special-topics/) for descriptions, prerequisites and meeting times):
+
+{% include special_topics_titles.html %}
 
 ## CS Course Prerequisite Chart
 

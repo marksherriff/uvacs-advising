@@ -3,7 +3,6 @@ layout: default
 title: Contact
 parent: Get Help
 nav_order: 2
-summary: "Department contacts, SEAS student support, accessibility and wellbeing resources."
 ---
 
 # Contact Information

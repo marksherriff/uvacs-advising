@@ -4,7 +4,6 @@ layout: default
 title: General Student Information
 parent: Get Help
 nav_order: 1
-summary: "Mailing lists, clubs, laptop loaners and info for all computing majors and minors."
 ---
 
 # General Student Information

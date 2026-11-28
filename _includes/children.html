@@ -1,8 +1,0 @@
-{%- assign kids = site.pages | where: "parent", page.title | sort: "nav_order" -%}
-<ul>
-{%- for p in kids -%}
-{%- unless p.nav_exclude %}
-<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.summary %} &mdash; {{ p.summary }}{% endif %}</li>
-{%- endunless -%}
-{%- endfor %}
-</ul>

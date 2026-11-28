@@ -5,7 +5,6 @@ title: BACS Information
 parent: Programs
 nav_order: 2
 has_children: true
-summary: "BA in Computer Science (College of Arts & Sciences): requirements, integration electives, declaring."
 ---
 
 # BACS Information

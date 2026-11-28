@@ -9,5 +9,3 @@ has_children: true
 {: .no_toc }
 
 The degrees, minor and concentrations offered by the Department of Computer Science.
-
-{% include children.html %}

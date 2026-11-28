@@ -11,7 +11,6 @@ cs_help_desk:     { email: cshelpdesk@virginia.edu }
 uvaccelerate_cs:  { email: cs-uvaccelerate@virginia.edu }
 
 # ---- Named people ----
-jimenez_calhoun:  { name: "SJ Jimènez-Calhoun", email: smj4z@virginia.edu }
 grimes:           { name: Sheri Grimes, email: prk2zq@virginia.edu }
 study_abroad_approver: { name: Charles Reiss, last: Reiss, email: creiss@virginia.edu }
 uvaccelerate_director: { name: Brad Campbell, email: bjc8c@virginia.edu }

@@ -1,0 +1,23 @@
+{%- assign details = site.data.special_topics_details -%}
+{%- for tc in site.data.current_term.special_topics_terms -%}
+{%- assign term_key = tc | append: "" -%}
+{%- assign data = site.data.special_topics[term_key] -%}
+{%- if data -%}
+{%- assign groups = "UGRD,GRAD" | split: "," -%}
+{%- for g in groups -%}
+{%- assign secs = data.sections | where: "career", g -%}
+{%- if secs.size > 0 -%}
+{%- if g == "UGRD" -%}{%- assign gname = "Undergraduate" -%}{%- else -%}{%- assign gname = "Graduate" -%}{%- endif %}
+
+**{{ gname }}, {{ data.label }}:**
+
+{% for s in secs -%}
+{%- assign d = details[s.key] -%}
+{%- if d.title and d.title != "" -%}{%- assign t = d.title -%}{%- else -%}{%- assign t = s.topic -%}{%- endif -%}
+{%- if t == "TBD" -%}{%- assign t = "Topic to be announced" -%}{%- endif -%}
+- [{{ t }}]({{ site.baseurl }}/special-topics/#sec-{{ s.key }}) (CS {{ s.catalog }}-{{ s.section }}, {{ s.instructors | join: ", " }})
+{% endfor -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- endfor %}

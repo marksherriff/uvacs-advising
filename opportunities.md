@@ -9,5 +9,3 @@ has_children: true
 {: .no_toc }
 
 Ways to go beyond the required courses.
-
-{% include children.html %}

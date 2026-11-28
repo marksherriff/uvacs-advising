@@ -3,7 +3,6 @@ layout: default
 title: CS Minor
 parent: Programs
 nav_order: 4
-summary: "Requirements and how to declare the CS minor."
 ---
 
 # CS Minor

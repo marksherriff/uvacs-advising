@@ -14,10 +14,14 @@ special_topics_terms: [1272]
 advising_hours:
   term_label: Fall 2026
   staff:
-    - { day: Tuesdays,   time: "2:00-4:00 PM",     who: grimes, room: Rice 107 }
-    - { day: Wednesdays, time: "10:00 AM-12:00 PM", who: grimes, room: Rice 107, note: career advising }
-    - { day: Wednesdays, time: "2:00-4:00 PM",     who: grimes, room: Rice 107, note: academic advising }
-    - { day: Thursdays,  time: "2:00-4:00 PM",     who: grimes, room: Rice 107 }
+    - { day: Tuesdays,  time: "2:00-4:00 PM", who: grimes, room: Rice 107 }
+    - day: Wednesdays
+      who: grimes
+      room: Rice 107
+      slots:
+        - { time: "10:00 AM-12:00 PM", note: career advising }
+        - { time: "2:00-4:00 PM",      note: academic advising }
+    - { day: Thursdays, time: "2:00-4:00 PM", who: grimes, room: Rice 107 }
   peer:
     term_label: Fall 2026
     slots:

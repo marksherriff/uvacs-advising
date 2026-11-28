@@ -4,7 +4,6 @@ title: Special Topics
 parent: Courses and Credit
 nav_order: 1
 permalink: /special-topics/
-summary: "Undergraduate and graduate special topics courses (CS x501) this term, refreshed from SIS."
 ---
 
 # CS Special Topics Courses

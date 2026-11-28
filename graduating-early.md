@@ -4,7 +4,6 @@ title: Graduating Early
 parent: Policies and Procedures
 nav_order: 1
 last_reviewed: 2026-11-28
-summary: "How to change your graduation year when you plan to finish early, for SEAS and College students."
 ---
 
 # Graduating Early

@@ -3,7 +3,6 @@ layout: default
 title: Cybersecurity Focal Path
 parent: Programs
 nav_order: 6
-summary: "The cybersecurity focal path."
 ---
 
 # Cybersecurity Focal Path

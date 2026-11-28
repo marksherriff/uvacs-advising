@@ -4,7 +4,6 @@ layout: default
 title: BSCS Information
 parent: Programs
 nav_order: 1
-summary: "BS in Computer Science (School of Engineering): requirements, checklists, senior thesis."
 ---
 
 # BSCS Information

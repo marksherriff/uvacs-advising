@@ -4,7 +4,6 @@ layout: default
 title: UVAccelerate
 parent: Opportunities
 nav_order: 2
-summary: "The 5th-year master's (UVAccelerate): common questions from CS undergrads."
 ---
 
 # UVAccelerate (aka UVXL)

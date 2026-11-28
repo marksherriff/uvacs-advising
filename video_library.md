@@ -3,7 +3,6 @@ layout: default
 title: Presentations and Videos
 parent: Opportunities
 nav_order: 4
-summary: "Recorded presentations and orientation sessions."
 ---
 
 # Presentations
