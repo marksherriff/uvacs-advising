@@ -30,7 +30,7 @@ This website is maintained by the faculty and staff of the Department of Compute
 Advising staff:
 
 {% for h in site.data.current_term.advising_hours.staff -%}
-- {{ h.day }}: {{ h.time }} w/ {{ site.data.contacts[h.who].name }} in {{ h.room }}
+- {{ h.day }}: {{ h.time }} w/ {{ site.data.contacts[h.who].name }} in {{ h.room }}{% if h.note %} ({{ h.note }}){% endif %}
 {% endfor %}
 Peer advisors ({{ site.data.current_term.advising_hours.peer.term_label }}):
 
