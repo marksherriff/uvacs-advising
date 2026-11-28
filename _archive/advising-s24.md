@@ -1,6 +1,6 @@
 ---
 layout: default
-title: BACS/BACS Advising (Spring 2024)
+title: BACS/BSCS Advising (Spring 2024)
 nav_order: 5
 parent: Getting Help / Advising
 nav_exclude: true

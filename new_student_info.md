@@ -1,4 +1,5 @@
 ---
+last_reviewed: 2026-01-16
 layout: default
 title: General Student Information
 nav_order: 3.7
@@ -7,7 +8,7 @@ nav_order: 3.7
 # General Student Information
 {: .no_toc }
 
-Page Last Updated: {{ site.time | date: '%A, %B %d, %Y' }}
+Last reviewed: {{ page.last_reviewed | date: '%B %d, %Y' }}
 
 
 1. TOC

@@ -64,7 +64,7 @@ The CS department does play a role in approving courses that satisfy CS major re
 
 For issues related to internships or finding a job that the faculty can't answer, all computing students should visit the website or office of the [Center for Engineering Career Development](https://www.engineering.virginia.edu/offices-programs/center-engineering-career-development) in Thornton Hall A-wing.  They work with both SEAS and BACS students.
 
-You can also take advantages of the resources at the [UVA Career Center](https://career.virginia.edu/).  Make sure to create a [Handshake](https://career.virginia.edu/Students/Explore/GettingStartedonHandshake) profile to get even more informaiton!
+You can also take advantages of the resources at the [UVA Career Center](https://career.virginia.edu/).  Make sure to create a [Handshake](https://career.virginia.edu/Students/Explore/GettingStartedonHandshake) profile to get even more information!
 
 For students particularly interested in pre-med / medical careers, please see [https://career.virginia.edu/Students/Connect/PreHealth](https://career.virginia.edu/Students/Connect/PreHealth).
 
@@ -115,7 +115,7 @@ See the [SEAS page on Declaring a Major or Minor]( {{ site.data.externallinks.se
 
 The CS contact for this is [Prof. Brad Campbell](mailto:bjc8c@virginia.edu) and the website is [https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate](https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate).
 
-For if you have CS-specific questions, please email [cs-UVAccelerate@virginia.edu](cs-UVAccelerate@virginia.edu) to reach all program directors and the CS office staff.  For more SEAS-related questions, please email the contacts on the UVAccelerate page.
+For if you have CS-specific questions, please email [cs-UVAccelerate@virginia.edu](mailto:cs-UVAccelerate@virginia.edu) to reach all program directors and the CS office staff.  For more SEAS-related questions, please email the contacts on the UVAccelerate page.
 
 ## Help with Taking a Graduate Course as an Undergrad
 

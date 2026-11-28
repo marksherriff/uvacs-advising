@@ -2,6 +2,7 @@
 layout: default
 title: F26 Special Topics
 parent: Course Information
+nav_exclude: true
 ---
 
 # CS Special Topics Courses for Fall 2026

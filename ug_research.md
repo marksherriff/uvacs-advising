@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Undergraduate Research
-nav_order: 5
+nav_order: 5.2
 ---
 
 # Undergraduate Research Opportunities

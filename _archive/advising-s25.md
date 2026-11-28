@@ -1,40 +1,43 @@
 ---
 layout: default
-title: BACS/BACS Advising (Fall 2024)
+title: BACS/BSCS Advising (Spring 2025)
 nav_order: 5
 parent: Getting Help / Advising
 nav_exclude: true
 ---
 
-# BACS and BSCS Advising before Course Registration (Fall 2024)
+# BACS and BSCS Advising before Course Registration (Spring 2025)
 {: .no_toc }
 
 1. TOC
 {:toc}
 
-## New Process for Advising for BACS and BSCS Majors during Fall 2024
+## New Process for Advising for BACS and BSCS Majors during Spring 2025
 
-The CS department is using a new process for advising BACS and BSCS majors before course registration for Spring 2025 begins. We first used this process in Spring 2024, and we're using it again in Fall 2024.  In the past every student was required to see their faculty advisor to get their registration hold released. But now things are different, so please read the following carefully.
+The CS department is using a new process for advising BACS and BSCS majors before course registration for Fall 2025 begins. We began to use this process in Spring 2024. Before then every student was required to see their faculty advisor to get their registration hold for the next fall or spring term is released. But now things are different, so please read the following carefully.
 
 ## Holds on your Registration
 
-You may have a department __advising hold__  that must get removed before you can register. You may have a hold added by someone other than CS (e.g. financial aid) that will stop you registering. __Important:__ you must take are of all holds before your sign-up time, as CS courses fill up very quickly and a delay in signing up can have a serious impact.
+You may have a department __advising hold__  that must get removed before you can register for the next fall or spring term. (Holds do not apply for summer registration.) You may have a hold added by someone other than CS (e.g. financial aid) that will stop you registering. __Important:__ you must take are of all holds before your sign-up time, as CS courses fill up very quickly and a delay in signing up can have a serious impact.
 
-*New!* Some students will have their __CS department advising holds__ removed automatically by October 18 without needing to see their advisor. Each CS major will be in one of three groups:
+*New!* Some students will have their __CS department advising holds__ removed automatically by April 3 without needing to see their advisor. Each CS major will be in one of three groups:
 
-* __Newly-declared BACS majors:__  BACS majors who declared after 3/1/2024 must see your faculty advisor before you're allowed to register for fall courses.
-* __Newly-declared BSCS majors:__  BSCS majors who declared in Spring or Summer should have already met with an advisor by now. You will not have a hold, but please see one of our advising staff or your faculty advisor if you have questions before you register for fall courses.
+* __Newly-declared  majors:__  First-year BSCS majors and BACS majors who declared after 10/1/2023 will be emailed about attending a group advising meetings. We'll record who attends, and your hold will be released. If you don't attend one of these, you'll need to see your faculty advisor before you're allowed to register for fall courses. But we strongly urge you to attend one of the group advising sessions.
 * __Students needing extra support:__ Some majors have been identified as needing some extra support through advising. We are emailing these students, who will need to meet with one of the department advising staff (SJ Jimenez or Sheri Grimes) before they can register.
-* __All other students__ will have their hold removed automatically by October 18 without needing to see their advisor. But, these students are encouraged to see their advisor or get assistance from another source, as appropriate.  See below for more info!
+* __All other students__ will have their hold removed automatically by April 3 without needing to see their advisor. But, these students are encouraged to see their advisor or get assistance from another source, as appropriate.  See below for more info!
 
+<!--
 You can see your [CS Faculty Advisor's Availability](https://myuva-my.sharepoint.com/:x:/g/personal/smj4z_virginia_edu/EcoD2dr4L79Hn-nz98_dFOIBG5v8VUzuSrBx5KqRIKOlnQ?e=BUcz6u&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
+-->
 
 ## Important Dates
 
-* Friday, October 18 – Courses for Spring 2025 are listed on SIS
-* Friday, October 18 -  CS majors who will have holds that wil be automatically dropped should see this reflected in SIS (but not before this date)
-* Friday, October 25 – Shopping Cart opens in SIS and enrollment appointments for Spring 2025 are visible
-* Monday, November 4 – Undergraduate Enrollment begins for Spring 2025
+* Friday, March 14 – Courses for Fall 2025 are listed on SIS
+* Friday, March 21 – Shopping Cart opens in SIS and enrollment appointments for summer and fall 2025 are visible
+* Tuesday, March 25 – Undergraduate Enrollment begins for Summer 2025 (Note: advising holds do not apply for summer registration)
+* Thursday, April 3 – CS majors who will have holds that wil be automatically dropped should see this reflected in SIS (but not before this date)
+* Monday, April 7 – Undergraduate Enrollment begins for Fall 2025
+* April 25 - remaining advising holds are removed
 
 ## Who to See for Certain Kinds of Advising or Help
 
@@ -42,7 +45,7 @@ Many majors assume their faculty advisor is the best person to answer every kind
 
 * __CS department's Advising Staff, SJ Jimenez and Sheri Grimes__:  SJ and Sheris are staff in CS who take the lead on supporting students with advising questions and helping the department better meet student needs. Students can contact them if they have particularly tricky issues (even those associated with "life" issues rather than academics). If they is not the person to handle your problem, they can get you to the right person. SJ is in Rice 420 with walk-in office hours posted on the door, or email [smj4z@virginia.edu](mailto:smj4z@virginia.edu).  Sheri is in Rice 425, with email [prk2zq@virginia.edu](mailto:prk2zq@virginia.edu)
 * __CS student Ambassadors:__ These are students CS has hired and trained to help provide advising information. They can give a "student view" and know to whom to direct any questions they can't answer. They're available at the walk-in table in the 4th floor Rice Hall common area for most of the day Monday-Friday.
-* __Your CS Faculty Advisor:__ CS faculty can talk to you about the field of computing in general, especially areas of advanced study or research. If you're thinking about research or grad school, they're a great resource. And if you're just looking to make a personal connection with a faculty member, don't hesitate to visit them during office hours etc. to say hello or just to talk. And if you have a question they can't answer, they'll know who you can contact.  You can find when your faculty advisor will be available on this page: [CS Faculty Advisor Availability](https://myuva-my.sharepoint.com/:x:/g/personal/tbh3f_virginia_edu/ERsaJ2DKmNxMiN_047hwlxoBEQTMpYD2J1MSclVcwDNUTg)
+* __Your CS Faculty Advisor:__ CS faculty can talk to you about the field of computing in general, especially areas of advanced study or research. If you're thinking about research or grad school, they're a great resource. And if you're just looking to make a personal connection with a faculty member, don't hesitate to visit them during office hours etc. to say hello or just to talk. And if you have a question they can't answer, they'll know who you can contact.  
 * __The BACS or BSCS Program Director:__ The Program Directors in CS can help with more complex issues beyond the "routine", including those require coordination with the Deans office or other departments.
     * BSCS Director: [Mark Sherriff, bscsdirector@virginia.edu](mailto:bscsdirector@virginia.edu)
     * BACS Director: [Tom Horton, bacsdirector@virginia.edu](mailto:bacsdirector@virginia.edu)

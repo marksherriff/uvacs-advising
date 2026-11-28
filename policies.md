@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Policies and Procedures
-nav_order: 5
+nav_order: 5.1
 ---
 
 # Policies and Procedures
@@ -19,11 +19,11 @@ A: The courses taken at another institution cannot apply toward prerequisites at
 
 If, however, the summer / J-term course is taken at UVA, SIS will treat the course the same as if you are taking it in the current semester.  Example: You are taking CS 2100 in the Spring semester and want to enroll in CS 3100 in the Fall.  CS 3100, however, requires that you have both CS 2100 and CS 2120.  If you register for CS 2120 over the summer at UVA, SIS will treat CS 2120 as part of your academic plan ahead of the fall and will allow you to register for CS 3100.
 
-__NOTE:__ Regardless of what SIS let's you register for, the CS department will still check all prerequisites at the start of each semester.  If you do not have the appropriate grades in the needed courses, we will drop you from the courses that have these prerequisites.
+__NOTE:__ Regardless of what SIS lets you register for, the CS department will still check all prerequisites at the start of each semester.  If you do not have the appropriate grades in the needed courses, we will drop you from the courses that have these prerequisites.
 
 ## CS Elective Policy
 
-CS electives consist of CS courses at the 3000 level or higher that are not already being used for a degree requirement.  These courses must have the CS mnemonic.  Per accredidation rules, CS electives must build upon foundational computer science material and therefore must have at least one non-introductory CS course as a prerequisite.  Additional CS electives may be required as part of the CS 4991 option for the senior thesis or to fill in missing credits due to place-out test.
+CS electives consist of CS courses at the 3000 level or higher that are not already being used for a degree requirement.  These courses must have the CS mnemonic.  Per accreditation rules, CS electives must build upon foundational computer science material and therefore must have at least one non-introductory CS course as a prerequisite.  Additional CS electives may be required as part of the CS 4991 option for the senior thesis or to fill in missing credits due to place-out test.
 
 __Guidelines for CS Electives:__
 
@@ -77,7 +77,7 @@ It is appropriate to mix and match independent study sections with other section
 * Having an undergrad in CS 4993 attend a graduate course as their primary learning activity
 * Having a BSCS student work on a year-long project with 3 credits of CS 4993 in one semester and 3 credits of CS 4980 in the other
 
-Independent study courses are variable credit courses, which means a student can register for 1, 2, or 3 credits of work in a given semester.  A studnet and faculty member can spread independent study credits out as well if that makese sense for the project (e.g., the student takes 1 credit of CS 4980 in the fall to do a literature review and 2 credits of CS 4980 in the spring to do the project).  Note that a student can only earn a total of 3 credits of CS 4993 and it count as a CS elective.  Any credits of CS 4993 beyond 3 will count as unrestricted elective credits.
+Independent study courses are variable credit courses, which means a student can register for 1, 2, or 3 credits of work in a given semester.  A student and faculty member can spread independent study credits out as well if that makes sense for the project (e.g., the student takes 1 credit of CS 4980 in the fall to do a literature review and 2 credits of CS 4980 in the spring to do the project).  Note that a student can only earn a total of 3 credits of CS 4993 and it count as a CS elective.  Any credits of CS 4993 beyond 3 will count as unrestricted elective credits.
 
 ## Policy on Enrolled Students Taking Course Work at Other Institutions
 
@@ -123,7 +123,7 @@ __For APMA:__ Any other APMA or MATH course credits not already being used towar
 
 __For any other SEAS course:__ Please see [the SEAS page on transfer information for details](https://engineering.virginia.edu/undergraduate-study/future-undergrads/transferring-uva-engineering).  This includes courses like ENGR 1010 and ENGR 1020.
 
-For more info about SEAS general requiremen courses, please contact Jesse Rogers (jr7up).
+For more info about SEAS general requirement courses, please contact Jesse Rogers (jr7up).
 
 
 ## Policy on Changing Graduation Year / Graduating Early
@@ -141,7 +141,7 @@ The timeframe for making this change is:
 - If it is currently the spring semester and you aim to graduate in one year in the next spring semester, submit your request between the Add Deadline (2 weeks after the start of the current spring semester) and March 15.
 - If it is currently the fall semester you aim to graduate in one year in the next fall semester, submit your request between the Add Deadline (2 weeks after the start of the current fall semester) and October 15.
 
-While requests can be made outside of this timeframe, the department cannot guarantee that a student's class year can be changed in time for the next registration cycle if the request comes in after the 15th of Februrary or September, respectively.
+While requests can be made outside of this timeframe, the department cannot guarantee that a student's class year can be changed in time for the next registration cycle if the request comes in after March 15 or October 15, respectively.
 
 If a SEAS student is in this position and wishes to proceed, they should create a course schedule plan in Stellic that shows how the degree can be finished in one year.  The student should then email [bscsdirector@virginia.edu](mailto:bscsdirector@virginia.edu) with the request, making sure to indicate the desired semester for graduation.  The program director will evaluate the schedule and the student's grades in Stellic. If the program director agrees that this plan is feasible, the program director will contact the SEAS school registrar to make the change in SIS.
 
@@ -217,7 +217,7 @@ Misconduct or lack of professionalism may result in a lower grade than demonstra
 
 ## Laptop policy for Computer Science courses
 
-There is already a policy in place that requires SEAS students to have and maintain a laptop for course work. However, the College does not have a similar policy. It is allowable for any faculty member to institute a laptop requirement for any Computer Science course as they see fit. If a student does not have access to a laptop that fits this requirement, the CS systems staff has obtained a number of long-term loaner computers that can be given to students. The student should contact the systems staff - [cshelpdesk@virginia.edu](cshelpdesk@virginia.edu) - in order to begin this process.
+There is already a policy in place that requires SEAS students to have and maintain a laptop for course work. However, the College does not have a similar policy. It is allowable for any faculty member to institute a laptop requirement for any Computer Science course as they see fit. If a student does not have access to a laptop that fits this requirement, the CS systems staff has obtained a number of long-term loaner computers that can be given to students. The student should contact the systems staff - [cshelpdesk@virginia.edu](mailto:cshelpdesk@virginia.edu) - in order to begin this process.
 
 The faculty member should make it clear to the students that laptops are required AND that this laptop loaner program is available to them. Students must return the laptop at the end of each semester, but can loan a new laptop at the beginning of the following semester if necessary. If, for some reason, the department finds that the demand for these laptops exceeds supply and a loaner is not able to be issued, then the faculty member must waive the laptop requirement for the student however they deem most appropriate.
 

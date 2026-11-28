@@ -1,7 +1,7 @@
 ---
 layout: default
 title: AI Concentration
-nav_order: 3.4
+nav_order: 3.5
 ---
 
 # Artificial Intelligence Concentration

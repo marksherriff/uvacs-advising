@@ -1,4 +1,5 @@
 ---
+last_reviewed: 2026-11-06
 layout: default
 title: BSCS Information
 nav_order: 3.1
@@ -7,7 +8,7 @@ nav_order: 3.1
 # BSCS Information
 {: .no_toc }
 
-Page Last Updated: {{ site.time | date: '%A, %B %d, %Y' }}
+Last reviewed: {{ page.last_reviewed | date: '%B %d, %Y' }}
 
 1. TOC
 {:toc}

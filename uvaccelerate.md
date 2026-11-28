@@ -1,4 +1,5 @@
 ---
+last_reviewed: 2025-08-27
 layout: default
 title: UVAccelerate
 nav_order: 3.6
@@ -6,7 +7,7 @@ nav_order: 3.6
 
 # UVAccelerate (aka UVXL)
 
-Page Last Updated: {{ site.time | date: '%A, %B %d, %Y' }}
+Last reviewed: {{ page.last_reviewed | date: '%B %d, %Y' }}
 
 This page (*maintained by FL*) is intended to cover some common questions from CS undergrads. Please read the SEAS's [UVXL webpage](https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate) before proceeding.
 

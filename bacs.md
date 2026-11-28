@@ -1,4 +1,5 @@
 ---
+last_reviewed: 2026-08-20
 layout: default
 title: BACS Information
 nav_order: 3.2
@@ -8,7 +9,7 @@ has_children: true
 # BACS Information
 {: .no_toc }
 
-Page Last Updated: {{ site.time | date: '%A, %B %d, %Y' }}
+Last reviewed: {{ page.last_reviewed | date: '%B %d, %Y' }}
 
 1. TOC
 {:toc}

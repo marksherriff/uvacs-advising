@@ -13,7 +13,7 @@ Guidance for students and faculty for completing the Technical Report as a part 
 
 Your technical report explains a computing research or implementation project for the SEAS Senior Thesis portfolio. It should show what problem you addressed, what you contributed, how you examined the work, and what the evidence supports. A strong report makes your technical reasoning understandable to a reader who was not involved in the project.
 
-This guide provides general information for BSCS students and CS faculty on what is often reuired for a successful Senior Thesis. Faculty instructions govern the project scope, report content, format, and assessment; this guide fills gaps. Course requirements and current SEAS portfolio submission requirements also apply. If instructions conflict, resolve the conflict with the supervising faculty member or course instructor before submission.
+This guide provides general information for BSCS students and CS faculty on what is often required for a successful Senior Thesis. Faculty instructions govern the project scope, report content, format, and assessment; this guide fills gaps. Course requirements and current SEAS portfolio submission requirements also apply. If instructions conflict, resolve the conflict with the supervising faculty member or course instructor before submission.
 
 ### How the report fits your course
 
