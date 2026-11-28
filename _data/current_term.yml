@@ -1,0 +1,26 @@
+# Roll the site to a new term HERE. This is the only file that should need a hand edit each term
+# (plus filling in descriptions that the special-topics PR flags).
+#
+# special_topics_terms: terms shown on the Special Topics page AND refreshed weekly from SIS by
+#   .github/workflows/update-special-topics.yml. Drop a term from this list once it is over.
+#   Term codes: 1 + two-digit year + (2 spring, 6 summer, 8 fall). 1272 = Spring 2027.
+current:
+  code: 1272
+  label: Spring 2027
+
+special_topics_terms: [1272]
+
+# Walk-in advising. `who` is a key in _data/contacts.yml.
+advising_hours:
+  term_label: Fall 2026
+  staff:
+    - { day: Mondays,    time: "2:00-4:00 PM",     who: jimenez_calhoun, room: Rice 106 }
+    - { day: Tuesdays,   time: "10:00 AM-12:00 PM", who: grimes,          room: Rice 107 }
+    - { day: Wednesdays, time: "2:00-4:00 PM",     who: jimenez_calhoun, room: Rice 106 }
+    - { day: Thursdays,  time: "2:00-4:00 PM",     who: grimes,          room: Rice 107 }
+    - { day: Fridays,    time: "2:00-4:00 PM",     who: jimenez_calhoun, room: Rice 106 }
+  peer:
+    term_label: Fall 2026
+    slots:
+      - { days: "Mondays and Wednesdays", time: "11:00 AM-2:00 PM", place: Davis Commons }
+      - { days: "Tuesdays and Thursdays", time: "2:00-4:00 PM",     place: Davis Commons }

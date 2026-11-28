@@ -1,0 +1,55 @@
+{%- assign term_key = include.term | append: "" -%}
+{%- assign data = site.data.special_topics[term_key] -%}
+{%- assign details = site.data.special_topics_details -%}
+{%- if data %}
+
+## {{ data.label }} {#term-{{ term_key }}}
+
+_Course, topic, instructor and meeting times are pulled from SIS (last refreshed {{ data.fetched }}). Check SIS for current seat availability._
+{% assign groups = "UGRD,GRAD" | split: "," %}
+{%- for g in groups -%}
+{%- assign secs = data.sections | where: "career", g -%}
+{%- if secs.size > 0 -%}
+{%- if g == "UGRD" -%}{%- assign gname = "Undergraduate" -%}{%- else -%}{%- assign gname = "Graduate" -%}{%- endif %}
+
+### {{ gname }} special topics, {{ data.label }} {#{{ term_key }}-{{ g | downcase }}}
+
+<table>
+<thead><tr><th>Course</th><th>Topic</th><th>Instructor</th><th>Meets</th></tr></thead>
+<tbody>
+{%- for s in secs -%}
+{%- assign d = details[s.key] -%}
+{%- if d.title and d.title != "" -%}{%- assign t = d.title -%}{%- else -%}{%- assign t = s.topic -%}{%- endif -%}
+{%- if t == "TBD" -%}{%- assign t = "Topic to be announced" -%}{%- endif %}
+<tr><td><a href="#sec-{{ s.key }}">CS {{ s.catalog }}-{{ s.section }}</a></td><td>{{ t }}</td><td>{{ s.instructors | join: ", " }}</td><td>{{ s.meets }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+{% for s in secs -%}
+{%- assign d = details[s.key] -%}
+{%- if d.title and d.title != "" -%}{%- assign t = d.title -%}{%- else -%}{%- assign t = s.topic -%}{%- endif -%}
+{%- if t == "TBD" -%}{%- assign t = "Topic to be announced" -%}{%- endif %}
+
+#### {{ t }} (CS {{ s.catalog }}-{{ s.section }}) {#sec-{{ s.key }}}
+
+**Instructor:** {{ s.instructors | join: ", " }} &nbsp;|&nbsp; **Meets:** {{ s.meets }} &nbsp;|&nbsp; **Credits:** {{ s.units }}
+
+{% if d.description and d.description != "" %}{{ d.description }}{% else %}_Description not yet posted. Ask the instructor or look the course up in SIS._{% endif %}
+{% if d.prerequisites and d.prerequisites != "" %}
+**Prerequisites:** {{ d.prerequisites }}
+{% endif -%}
+{%- if d.website and d.website != "" %}
+**Course website:** [{{ d.website }}]({{ d.website }})
+{% endif -%}
+{%- if d.note and d.note != "" %}
+**Note:** {{ d.note }}
+{% endif %}
+{% endfor -%}
+{%- endif -%}
+{%- endfor -%}
+{%- else %}
+
+## {{ term_key }}
+
+_Special topics for this term are not available yet._
+{% endif -%}

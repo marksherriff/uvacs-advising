@@ -1,0 +1,18 @@
+# People and role mailboxes. Write pages in terms of ROLES and pull names/emails from here, so a
+# staffing change is a one-line edit. Use in pages as {{ site.data.contacts.bacs_director.name }}
+# or {% include contact.html who="bacs_director" %} (a mailto link).
+
+# ---- Role mailboxes (stable addresses) ----
+cs_office:        { email: cs-office@virginia.edu }
+bscs_director:    { email: bscsdirector@virginia.edu }
+bacs_director:    { email: bacsdirector@virginia.edu, name: Robbie Hott }
+cs_minor_director: { email: csminordirector@virginia.edu }
+cs_help_desk:     { email: cshelpdesk@virginia.edu }
+uvaccelerate_cs:  { email: cs-uvaccelerate@virginia.edu }
+
+# ---- Named people ----
+jimenez_calhoun:  { name: "SJ Jimènez-Calhoun", email: smj4z@virginia.edu }
+grimes:           { name: Sheri Grimes, email: prk2zq@virginia.edu }
+study_abroad_approver: { name: Charles Reiss, last: Reiss, email: creiss@virginia.edu }
+uvaccelerate_director: { name: Brad Campbell, email: bjc8c@virginia.edu }
+seas_registrar:   { name: Jesse Rogers, id: jr7up }

@@ -1,0 +1,829 @@
+{
+ "pageCount": 1,
+ "classes": [
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "1501",
+   "class_section": "001",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Cracking the Coding Interview",
+   "units": "1",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Briana Morrison"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "We",
+     "start_time": "17.00.00.000000",
+     "end_time": "17.50.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "2501",
+   "class_section": "001",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Intro to Game Programming",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Robbie Hott"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "09.30.00.000000",
+     "end_time": "10.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "2501",
+   "class_section": "002",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Back to the HCI Future",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Panagiotis Apostolellis"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "3501",
+   "class_section": "001",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Foundations of Data Analysis",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Jundong Li"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "11.00.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "3501",
+   "class_section": "002",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Back to the HCI Future",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Panagiotis Apostolellis"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "001",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Internet of Things",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Kun Qian"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "002",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Adv Algorithms & Impl",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Mark Floryan"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "11.00.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "003",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "AI & Humanity",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "David Evans"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "004",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Digital Wellbeing",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Angela Orebaugh"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "11.00.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "005",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "TBD",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Kevin Sullivan"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "006",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Specification Engineering",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Matthew Dwyer"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "007",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Workshop AI Agents",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Henry Kautz"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWeFr",
+     "start_time": "13.00.00.000000",
+     "end_time": "13.50.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "008",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Environmental Intelligence",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Rich Nguyen"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "009",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Computer Vision",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Zezhou Cheng"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "011",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Human-Robot Interaction",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Tariq Iqbal"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "09.30.00.000000",
+     "end_time": "10.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "012",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Hardware Security",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Ashish Venkat"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "001",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Network Security and Privacy",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Yixin Sun"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "12.30.00.000000",
+     "end_time": "13.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "002",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Geometry of Data",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Tom Fletcher"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "09.30.00.000000",
+     "end_time": "10.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "003",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "CPU/GPU Memory Systems",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Kevin Skadron"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "004",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Data Privacy",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Tianhao Wang"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "11.00.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "005",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Security of AI Systems",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Wajih Ul Hassan"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "006",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Multi-Robot Navigation",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Rohan Chandra"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "11.00.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "007",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Specification Engineering",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Matthew Dwyer"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "008",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Learning in Robotics",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Madhur Behl"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "Fr",
+     "start_time": "09.30.00.000000",
+     "end_time": "12.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "009",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "TBD",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Yanjun Qi"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "010",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Cloud System Reliability",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Chang Lou"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "12.30.00.000000",
+     "end_time": "13.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "011",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Advanced SE",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Sebastian Elbaum"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "09.30.00.000000",
+     "end_time": "10.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "012",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Hardware Security",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Ashish Venkat"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWe",
+     "start_time": "14.00.00.000000",
+     "end_time": "15.15.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "013",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "AI for Digital Health",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Subigya Nepal"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "12.30.00.000000",
+     "end_time": "13.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "6501",
+   "class_section": "014",
+   "acad_career": "GRAD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Special Topics in Computer Science",
+   "topic": "ML for Software Reliability",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Wenxi Wang"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "TuTh",
+     "start_time": "15.30.00.000000",
+     "end_time": "16.45.00.000000",
+     "facility_descr": "***"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "1110",
+   "class_section": "001",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "A",
+   "descr": "Introduction to Programming",
+   "topic": "",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Arohi Khargonkar"
+    }
+   ],
+   "meetings": [
+    {
+     "days": "MoWeFr",
+     "start_time": "12.00.00.000000",
+     "end_time": "12.50.00.000000"
+    }
+   ]
+  },
+  {
+   "strm": "1272",
+   "subject": "CS",
+   "catalog_nbr": "4501",
+   "class_section": "099",
+   "acad_career": "UGRD",
+   "component": "LEC",
+   "class_stat": "X",
+   "descr": "Special Topics in Computer Science",
+   "topic": "Cancelled Example",
+   "units": "3",
+   "instruction_mode": "P",
+   "instructors": [
+    {
+     "name": "Nobody"
+    }
+   ],
+   "meetings": []
+  }
+ ]
+}

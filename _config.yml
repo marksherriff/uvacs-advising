@@ -90,6 +90,10 @@ callouts:
     title: IMPORTANT UPDATE
     color: green
 
+# Files that should not be published
+exclude:
+  - CONTRIBUTING.md
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to

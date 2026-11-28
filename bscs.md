@@ -2,7 +2,9 @@
 last_reviewed: 2026-11-06
 layout: default
 title: BSCS Information
-nav_order: 3.1
+parent: Programs
+nav_order: 1
+summary: "BS in Computer Science (School of Engineering): requirements, checklists, senior thesis."
 ---
 
 # BSCS Information
@@ -37,7 +39,7 @@ __Transferring Credits from Another University:__ Individual courses in Computer
 * [UVA BSCS Degree Checklist]({{ site.data.externallinks.bscs_checklist}}) - For students matriculating to UVA Fall 2025 and later
 * [UVA BSCS Degree Checklist]({{ site.data.externallinks.bscs_checklist_pref25}}) - For students who matriculated to UVA prior to Fall 2025
 * [UVA BSCS Example Semester Schedule]({{ site.data.externallinks.bscs_example_schedule }})
-* [Course Prerequisite Chart]({{ baseurl }} /courses.html#prerequisite-chart)
+* [Course Prerequisite Chart]({{ baseurl }}/courses.html#cs-course-prerequisite-chart)
 
 ## Degree Requirements
 
@@ -82,9 +84,9 @@ These courses are the next set of courses students take after finishing Introduc
 * [CS 2100 - Data Structures and Algorithms 1]({{ baseurl }}/courses.html#cs-2100-data-structures-and-algorithms-1) (Credits: 4)
 * [CS 2120 - Discrete Mathematics and Theory 1]({{ baseurl }}/courses.html#cs-2120-discrete-mathematics-and-theory-1) (Credits: 3)
 * [CS 2130 - Computer Systems and Organization 1]({{ baseurl }}/courses.html#cs-2130-computer-systems-and-organization-1) (Credits: 4)
-* [CS 3100 - Data Structures and Algorithms 2]({{ baseurl }}/courses.html#cs-2100-data-structures-and-algorithms-2) (Credits: 3)
-* [CS 3120 - Discrete Mathematics and Theory 2]({{ baseurl }}/courses.html#cs-2120-discrete-mathematics-and-theory-2) (Credits: 3)
-* [CS 3130 - Computer Systems and Organization 2]({{ baseurl }}/courses.html#cs-2130-computer-systems-and-organization-2) (Credits: 4)
+* [CS 3100 - Data Structures and Algorithms 2]({{ baseurl }}/courses.html#cs-3100-data-structures-and-algorithms-2) (Credits: 3)
+* [CS 3120 - Discrete Mathematics and Theory 2]({{ baseurl }}/courses.html#cs-3120-discrete-mathematics-and-theory-2) (Credits: 3)
+* [CS 3130 - Computer Systems and Organization 2]({{ baseurl }}/courses.html#cs-3130-computer-systems-and-organization-2) (Credits: 4)
 * [CS 3140 - Software Development Essentials]({{ baseurl }}/courses.html#cs-3140-software-development-essentials) (Credits: 3)
 
 ### Upper-Level Required Courses

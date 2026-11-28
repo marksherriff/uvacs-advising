@@ -2,6 +2,8 @@
 layout: default
 title: Declaring the BACS
 parent: BACS Information
+grand_parent: Programs
+nav_order: 1
 ---
 
 # Declaring the BACS Major

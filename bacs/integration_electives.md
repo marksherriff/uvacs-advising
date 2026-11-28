@@ -2,6 +2,8 @@
 layout: default
 title: Integration Electives
 parent: BACS Information
+grand_parent: Programs
+nav_order: 2
 ---
 
 # BACS Integration Electives

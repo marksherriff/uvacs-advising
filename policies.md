@@ -1,11 +1,14 @@
 ---
 layout: default
 title: Policies and Procedures
-nav_order: 5.1
+nav_order: 4
+has_children: true
 ---
 
 # Policies and Procedures
 {: .no_toc }
+
+These are the rules the CS department sets and enforces for undergraduate computing courses and programs. For who to ask about something, and for rules owned by the College, SEAS or the University, see [Get Help]({{ site.baseurl }}/advising.html).
 
 1. TOC
 {:toc}
@@ -123,31 +126,12 @@ __For APMA:__ Any other APMA or MATH course credits not already being used towar
 
 __For any other SEAS course:__ Please see [the SEAS page on transfer information for details](https://engineering.virginia.edu/undergraduate-study/future-undergrads/transferring-uva-engineering).  This includes courses like ENGR 1010 and ENGR 1020.
 
-For more info about SEAS general requirement courses, please contact Jesse Rogers (jr7up).
+For more info about SEAS general requirement courses, please contact {{ site.data.contacts.seas_registrar.name }} ({{ site.data.contacts.seas_registrar.id }}).
 
 
 ## Policy on Changing Graduation Year / Graduating Early
 
-*Note:* Effective 2/28/2024, the College of Arts and Sciences will no longer manually change a student’s expected graduation term, which means College students cannot get an updated registration time when they plan to graduate early. This will not prevent a BACS student from graduating early; they will simply apply for graduation in SIS during the semester in which they will graduate.  [This website](https://college.as.virginia.edu/graduation) appears to document how to do this, but contact your College Association Dean if you have questions.
-
-For SEAS students, read the following information below.
-
-The department will help a CS student in SEAS change their graduation year / class year standing in SIS because they are graduating early when they have two semesters remaining at UVA.  This typically means the student has roughly 30 credits remaining.
-
-_The primary reason for requesting a graduation year change at this time is so that a student can register for STS 4500 in their penultimate semester._  STS 4500 has a prerequisite of 4th-year standing, so it's important to make your request _on time_ so that a student can register with the other 4th years to get into STS 4500.  Third-years can try to register for STS 4500 without applying for a graduation date change, but that request has to be approved by the STS 4500 professor, not someone in CS.
-
-The timeframe for making this change is:
-
-- If it is currently the spring semester and you aim to graduate in one year in the next spring semester, submit your request between the Add Deadline (2 weeks after the start of the current spring semester) and March 15.
-- If it is currently the fall semester you aim to graduate in one year in the next fall semester, submit your request between the Add Deadline (2 weeks after the start of the current fall semester) and October 15.
-
-While requests can be made outside of this timeframe, the department cannot guarantee that a student's class year can be changed in time for the next registration cycle if the request comes in after March 15 or October 15, respectively.
-
-If a SEAS student is in this position and wishes to proceed, they should create a course schedule plan in Stellic that shows how the degree can be finished in one year.  The student should then email [bscsdirector@virginia.edu](mailto:bscsdirector@virginia.edu) with the request, making sure to indicate the desired semester for graduation.  The program director will evaluate the schedule and the student's grades in Stellic. If the program director agrees that this plan is feasible, the program director will contact the SEAS school registrar to make the change in SIS.
-
-We __will not__ accept requests to change a graduation year / class standing when a student has more than two regular semesters remaining at UVA because it is not uncommon for students to think they want to graduate early, only to find that they require more time or want to stay for other reasons. 
-
-Further, if we process this change for you, __you are committing to graduating early and cannot revert this change except under special circumstances.__
+This now has its own page: **[Graduating Early]({{ site.baseurl }}/graduating-early.html)**.
 
 ## Policy on Conflicts Between Required Courses for Graduating Students
 
@@ -217,7 +201,7 @@ Misconduct or lack of professionalism may result in a lower grade than demonstra
 
 ## Laptop policy for Computer Science courses
 
-There is already a policy in place that requires SEAS students to have and maintain a laptop for course work. However, the College does not have a similar policy. It is allowable for any faculty member to institute a laptop requirement for any Computer Science course as they see fit. If a student does not have access to a laptop that fits this requirement, the CS systems staff has obtained a number of long-term loaner computers that can be given to students. The student should contact the systems staff - [cshelpdesk@virginia.edu](mailto:cshelpdesk@virginia.edu) - in order to begin this process.
+There is already a policy in place that requires SEAS students to have and maintain a laptop for course work. However, the College does not have a similar policy. It is allowable for any faculty member to institute a laptop requirement for any Computer Science course as they see fit. If a student does not have access to a laptop that fits this requirement, the CS systems staff has obtained a number of long-term loaner computers that can be given to students. The student should contact the systems staff - [{{ site.data.contacts.cs_help_desk.email }}](mailto:{{ site.data.contacts.cs_help_desk.email }}) - in order to begin this process.
 
 The faculty member should make it clear to the students that laptops are required AND that this laptop loaner program is available to them. Students must return the laptop at the end of each semester, but can loan a new laptop at the beginning of the following semester if necessary. If, for some reason, the department finds that the demand for these laptops exceeds supply and a loaner is not able to be issued, then the faculty member must waive the laptop requirement for the student however they deem most appropriate.
 

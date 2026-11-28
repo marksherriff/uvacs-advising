@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Grad - Fall 2024
-parent: Course Information
+parent: Courses and Credit
 nav_exclude: true
 ---
 

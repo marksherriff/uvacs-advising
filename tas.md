@@ -1,7 +1,9 @@
 ---
 layout: default
 title: Teaching Assistants
-nav_order: 8
+parent: Opportunities
+nav_order: 3
+summary: "Becoming a teaching assistant."
 ---
 
 # Undergraduate Teaching Assistants

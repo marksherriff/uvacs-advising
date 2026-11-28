@@ -1,0 +1,1 @@
+{%- assign c = site.data.contacts[include.who] -%}<a href="mailto:{{ c.email }}">{% if include.text %}{{ include.text }}{% elsif include.show == "email" or c.name == nil %}{{ c.email }}{% else %}{{ c.name }}{% endif %}</a>

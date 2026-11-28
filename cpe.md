@@ -1,7 +1,9 @@
 ---
 layout: default
 title: CpE Information
-nav_order: 3.3
+parent: Programs
+nav_order: 3
+summary: "BS in Computer Engineering (joint with ECE): requirements and checklists."
 ---
 
 # Computer Engineering Information

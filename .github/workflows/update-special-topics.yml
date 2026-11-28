@@ -1,0 +1,41 @@
+name: Refresh special topics from SIS
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays, 09:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml requests
+      - name: Run tests
+        run: python3 -m unittest _scripts/test_update_special_topics.py
+      - name: Fetch SIS data for the terms in _data/current_term.yml
+        run: python3 _scripts/update_special_topics.py --from-config --report "$RUNNER_TEMP/report.md"
+      - name: Open or update a pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain _data)" ]; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B auto/special-topics
+          git add _data
+          git commit -m "Refresh special topics from SIS"
+          git push --force origin auto/special-topics
+          if [ "$(gh pr view auto/special-topics --json state -q .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr edit auto/special-topics --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh pr create --base main --head auto/special-topics \
+              --title "Refresh special topics from SIS" --body-file "$RUNNER_TEMP/report.md"
+          fi

@@ -1,7 +1,9 @@
 ---
 layout: default
 title: Undergraduate Research
-nav_order: 5.2
+parent: Opportunities
+nav_order: 1
+summary: "Getting involved in undergraduate research."
 ---
 
 # Undergraduate Research Opportunities

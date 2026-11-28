@@ -1,7 +1,9 @@
 ---
 layout: default
 title: Place-Out Tests
-nav_order: 6
+parent: Courses and Credit
+nav_order: 3
+summary: "CS 1110 and CS 2100 place-out tests."
 ---
 
 # Place-Out Tests

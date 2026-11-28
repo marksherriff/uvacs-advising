@@ -2,7 +2,9 @@
 last_reviewed: 2025-08-27
 layout: default
 title: UVAccelerate
-nav_order: 3.6
+parent: Opportunities
+nav_order: 2
+summary: "The 5th-year master's (UVAccelerate): common questions from CS undergrads."
 ---
 
 # UVAccelerate (aka UVXL)
@@ -15,7 +17,7 @@ This page (*maintained by FL*) is intended to cover some common questions from C
 
 No. You should apply for the MCS in the regular way. Please refer to the sample timeline below. 
 
-![](materials\uvxl-timeline-23fall.png)
+![](/materials/uvxl-timeline-23fall.png)
 
 **Q2: But I have room in my year 3! I want to get head start for my MCS.** 
 
@@ -56,7 +58,7 @@ Please initiate a Request Forms: Enrolling in a Graduate Level Course via this l
 
 **Q10: How does the student know where their form is and do they get a notification once it is denied or processed?**
 
-The student will not know where the form is in the approval process, but they will be notified once everything is approved or if their request is denied.  If they submitted the form a while ago, they can email Mr. Jesse Rogers (the SEAS registrar) to get a status on their request.  Many times it’s held up somewhere, and they can resend the form to the recipient. 
+The student will not know where the form is in the approval process, but they will be notified once everything is approved or if their request is denied.  If they submitted the form a while ago, they can email Mr. {{ site.data.contacts.seas_registrar.name }} (the SEAS registrar) to get a status on their request.  Many times it’s held up somewhere, and they can resend the form to the recipient. 
 
 **Q11: How can I get TA and/or RA positions?**
 

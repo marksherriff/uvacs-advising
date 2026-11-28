@@ -1,0 +1,163 @@
+# Hand-maintained details for special-topics sections (SIS does not provide these).
+# Key = <term>-<catalog>-<section>, e.g. 1272-4501-006.  Fields (all optional):
+#   title          friendly title shown instead of SIS's abbreviated topic
+#   description    course description (markdown ok)
+#   prerequisites  prerequisite text
+#   website        course website or syllabus URL
+#   note           anything else students should know
+#   match          used by the updater to carry text forward to a later term; leave it alone
+# The updater only ever APPENDS stubs to this file; it never rewrites what you wrote.
+
+1272-2501-001:
+  match: ug--intro-to-game-programming--hott
+  title: Introduction to Game Programming and Design
+  description: This course is an introductory course in video game design and creation. We will focus on both the design and technical aspects of creating a game, from concept inception and prototyping through coding and playtesting. There will be a heavy focus on playing games and evaluating them. Students will also create games in the course using game building tools.
+  prerequisites: Any introductory programming class, including all intro CS courses, but also introductory Python courses offered from Physics, Statistics, etc.
+1272-4501-001:
+  match: ug--internet-of-things--qian
+  title: IoT
+  description: This course introduces ubiquitous IoT sensing technologies enabled by pervasive wireless communication and sensing signals (e.g., Wi-Fi and Radar). It covers sensor modalities, AI and signal processing algorithms, and real-world applications—such as smart homes, intelligent transportation, and environmental monitoring—through lectures, hands-on projects, and discussions of cutting-edge research topics.
+  prerequisites: CS 2130 and CS 3140
+1272-4501-002:
+  match: ug--adv-algorithms-impl--floryan
+  title: Adv. Algorithms
+  description: In this course, we explore data structures and algorithms beyond the standard CS curriculum. Topics include Fenwick Trees, Segment Trees, Linear Programming, Computational Geometry, and Approximation Algorithms.
+  prerequisites: CS 3100
+1272-4501-003:
+  match: ug--ai-humanity--evans
+  title: AI and Humanity
+  description: This course explores current and future impacts of AI on humanity. We aim to understand both potential benefits and harms, as well as technical and non-technical ways to mitigate harms from AI and abuses of AI systems. Expected topics include safety, creativity, productivity, economic disruption, fairness, privacy, robustness, and cultural diminishment.
+  prerequisites: CS 2100 or instructor permission
+1272-4501-004:
+  match: ug--digital-wellbeing--orebaugh
+  title: Digital Wellbeing
+  description: ''
+  prerequisites: Completed CS 2100 with a grade of C- or better or successfully completed the CS 2100 place out test.
+1272-4501-005:
+  match: ug--tbd--sullivan
+  title: Systemic Certification
+  description: ''
+  prerequisites: CS 2120 and CS 3140
+1272-4501-006:
+  match: ug--specification-engineering--dwyer
+  title: Specification Engineering
+  description: Students will learn how to specify the intended behavior of software systems using mathematical logic and then use specifications to verify that implementations conform to the specifications. They will also use emerging industrial frameworks that support specification and verification, like Verus for Rust, which has been used in multiple large deployed systems in industry and will also leverage agentic approaches to synthesize proofs.  A significant part of the course will be applying the learned methods to specify and verify existing Rust software systems in the context of a 8+ week project.  Students will leverage generative AI to support validation of specifications and generation of proof code - using methods employed in industrial practice.
+  prerequisites: CS 2120 and CS 3140;   Knowledge of Rust is helpful, but not required.
+  website: https://matthewbdwyer.github.io/4501/
+1272-4501-007:
+  match: ug--workshop-ai-agents--kautz
+  title: Workshop on Building AI Agents
+  description: 'In this hands-on workshop, we will learn how to build AI agents: systems powered by large-language models that autonomously interact with services, tools, and other agents.'
+  prerequisites: CS 3140
+1272-4501-008:
+  match: ug--environmental-intelligence--nguyen
+  title: Environmental Intelligence
+  description: Environmental Intelligence is a project-based learning course where students use AI to monitor ecosystems, reduce environmental harm, and prepare for natural disasters. Instead of lectures, each week pairs a discussion seminar with a build lab.
+  prerequisites: Completed CS 2100 with a grade of C- or better or successfully completed the CS 2100 place out test.
+1272-4501-009:
+  match: ug--computer-vision--cheng
+  title: 3D Vision
+  description: The ability to perceive the world in 3D is critically important for humans and has extensive applications in robotics, graphics, virtual/augmented reality, and more. This course will delve into the foundational concepts and recent advancements at the intersection of machine learning and 3D computer vision.
+  prerequisites: 'APMA 3080. This course assumes basic knowledge in Linear Algebra, Optimization, and Deep learning. In particular, students should be familiar with topics including, Linear Algebra: matrix multiplication and inversion, rank, Singular Value Decomposition (SVD), etc. Numeric Optimization: iterative optimization (e.g. SGD), constrained optimization Deep Learning: common neural network architecture (e.g., MLP, ConvNets, Transformer), loss functions, optimizers, regularization, etc.'
+1272-6501-001:
+  match: gr--network-security-and-privacy--sun
+  title: Network Security and Privacy
+  description: This course investigates security and privacy issues that stem from the Internet infrastructure. We will cover topics such as BGP security, DNS security, DDoS attacks, and anonymous communications. We will also look at various mechanisms to secure the Internet infrastructure as well as privacy enhancing technologies. This course will involve literature review and paper presentation/discussion.
+  prerequisites: CSO2 or equivalent. Some knowledge in computer networks will be beneficial but not required.
+1272-6501-003:
+  match: gr--cpu-gpu-memory-systems--skadron
+  title: Memory Systems for CPUs, GPUs, and AI Accelerators
+  description: This course examines the memory systems of modern processing units. The first third of the course is a series of lectures on the memory system, including cache, main memory, and storage. The remainder of the coruse explores a series of research papers that propose innovations in the memory system, focusing on DRAM, including novel organizations, interfaces, and in/near-memory computing.  The course includes a research project as well as a series of programming projects, and each student will lead 1-2 discussions on our paper readings.
+  prerequisites: CSO2 or equivalent. Familiarity with C or C++ is beneficial.
+1272-6501-004:
+  match: gr--data-privacy--wang
+  title: Data Privacy
+  description: This course introduces modern data privacy through concrete attacks, practical defenses, and hands-on labs. Topics include data extraction, membership inference, linkage and reconstruction attacks; differential privacy and privacy–utility tradeoffs; privacy-aware machine learning; and privacy-enhancing technologies such as secure multiparty computation, homomorphic encryption, trusted execution environments, and network privacy. Students will also complete a scoped final project.
+  prerequisites: Proficiency in Python programming and probability. A prior course in machine learning, security, cryptography, or data science is recommended but not required.
+1272-6501-005:
+  match: gr--security-of-ai-systems--hassan
+  title: 'Security of AI Systems: Attacks & Defenses'
+  description: This graduate seminar explores the security of large language models and AI systems. Topics include adversarial attacks, jailbreaking, prompt injection, data poisoning, safety alignment, guardrails, and secure deployment architectures. Students will critically analyze recent research from top-tier venues (IEEE S&P, USENIX Security, CCS, NDSS, NSDI, ASPLOS) and leading industry labs, present papers, and conduct original research projects.
+  prerequisites: ''
+1272-6501-006:
+  match: gr--multi-robot-navigation--chandra
+  title: 'Multi-Robot Systems: Theory and Algorithms'
+  description: 'The course is organized into three parts: Part I (Theory), Part II (Algorithms), and Part III (Student Participation), and is intended to prepare graduate students to both conduct rigorous theoretical research in multi-robot navigation (MRN) and to pursue application-driven work grounded in a strong mathematical foundation.'
+  prerequisites: (1) Basic calculus (Chain rule, partial derivatives, gradients, vector fields, etc.) (2) Basic linear algebra and vector geometry (matrix multiplication, vector addition, etc, and (3) Mathematical maturity (be able to read and understand technical research papers).
+1272-6501-008:
+  match: gr--learning-in-robotics--behl
+  title: Learning in Robotics
+  description: This course develops the mathematical foundations of robot learning, connecting classical methods for state estimation, planning, and control to modern learning-based approaches. Topics include Bayesian and Kalman filtering, dynamic programming, optimal control, imitation learning, reinforcement learning, and model-based and offline learning. Students will develop the tools to understand how robots reason under uncertainty, predict the consequences of actions, and learn from data and experience.
+  prerequisites: ''
+  website: https://linklab-uva.github.io/robotlearning/
+  note: Undergraduates may enroll with instructor approval (via SIS)
+1272-6501-009:
+  match: gr--tbd--qi
+  title: 'Agentic AI: Risks, Benefits, and Real-World Use'
+  description: ''
+  prerequisites: ''
+1272-6501-010:
+  match: gr--cloud-system-reliability--lou
+  title: Cloud System Reliability
+  description: This course explores the foundational principles, practical aspects, and emerging trends in the reliability of cloud-based systems.
+  prerequisites: ''
+1272-6501-011:
+  match: gr--advanced-se--elbaum
+  title: Advanced SE
+  description: This course explores, reproduces, and enhances state-of-the-art software engineering techniques from top-tier research conferences, covering the entire development lifecycle with a dedicated focus on leveraging agentic AI. Students will engage in paper reading, infrastructure setup, empirical studies, and hands-on technique development.
+  prerequisites: ''
+1272-6501-012:
+  match: gr--hardware-security--venkat
+  title: Hardware Security
+  description: ''
+  prerequisites: ''
+1272-6501-013:
+  match: gr--ai-for-digital-health--nepal
+  title: AI for Digital Health
+  description: ''
+  prerequisites: ''
+1272-6501-014:
+  match: gr--ml-for-software-reliability--wang
+  title: Machine Learning for Software Reliability
+  description: ''
+  prerequisites: ''
+
+1272-1501-001:
+  match: ug--cracking-the-coding-interview--morrison
+  description: ''
+  prerequisites: ''
+
+1272-2501-002:
+  match: ug--back-to-the-hci-future--apostolellis
+  description: ''
+  prerequisites: ''
+
+1272-3501-001:
+  match: ug--foundations-of-data-analysis--li
+  description: ''
+  prerequisites: ''
+
+1272-3501-002:
+  match: ug--back-to-the-hci-future--apostolellis
+  description: ''
+  prerequisites: ''
+
+1272-4501-011:
+  match: ug--human-robot-interaction--iqbal
+  description: ''
+  prerequisites: ''
+
+1272-4501-012:
+  match: ug--hardware-security--venkat
+  description: ''
+  prerequisites: ''
+
+1272-6501-002:
+  match: gr--geometry-of-data--fletcher
+  description: ''
+  prerequisites: ''
+
+1272-6501-007:
+  match: gr--specification-engineering--dwyer
+  description: ''
+  prerequisites: ''

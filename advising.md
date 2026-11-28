@@ -1,12 +1,31 @@
 ---
 layout: default
-title: Getting Help / Advising
+title: Get Help
 nav_order: 5
-has_children: false
+has_children: true
 ---
 
-# Getting Help / Advising
+# Get Help
 {: .no_toc }
+
+This page tells you **who to ask and how** for common situations. Rules the CS department sets and enforces are on the [Policies and Procedures]({{ site.baseurl }}/policies.html) page. Rules owned by the College, SEAS or the University are linked here instead of repeated, so check the official source for the latest.
+
+## Find help by situation
+
+| I need to... | Go to |
+|---|---|
+| Graduate early | [Graduating Early]({{ site.baseurl }}/graduating-early.html) |
+| Get into a full course or one I lack prerequisites for | [Help with getting into a course](#help-with-getting-into-a-course) |
+| Add or drop a course | [Help with adding or dropping a course](#help-with-adding-or-dropping-a-course) |
+| Take more (or fewer) credit hours | [Help with overload credit hours](#help-with-taking-overload-credit-hours) |
+| Take a graduate course as an undergraduate | [Help with taking a graduate course](#help-with-taking-a-graduate-course-as-an-undergrad) |
+| Get a study-abroad course approved | [Help with studying abroad](#help-with-studying-abroad) |
+| Fix something that looks wrong in SIS or Stellic | [Help with issues in SIS](#help-with-issues-in-sis) |
+| Ask about non-CS or general education requirements | [Help with non-CS requirements](#help-with-non-cs-eg-general-education-requirements) |
+| Declare a second major or a minor | [Help with declaring a second major](#help-with-declaring-a-second-major--double-major) |
+| Plan a 5th-year master's | [UVAccelerate]({{ site.baseurl }}/uvaccelerate.html) |
+| Find internships or career advice | [Help with internships and career planning](#help-with-internships--career-planning) |
+| Request an exception to your degree requirements | Email your program director: [BSCS]({{ 'mailto:' | append: site.data.contacts.bscs_director.email }}) or [BACS]({{ 'mailto:' | append: site.data.contacts.bacs_director.email }}) |
 
 1. TOC
 {:toc}
@@ -55,9 +74,9 @@ Start with the International Studies office - [https://www.virginia.edu/academic
 
 The CS department does play a role in approving courses that satisfy CS major requirements.
 
-* To see if a __CS course will count for a CS major requirement__, both BACS and BSCS majors should contact Prof. Charles Reiss @ [creiss@virginia.edu](mailto:creiss@virginia.edu). Email him with details about the course (such as a website describing the course). If you're a BACS student he will email the BACS Program Director with his decision after he evaluates the course.
+* To see if a __CS course will count for a CS major requirement__, both BACS and BSCS majors should contact Prof. {{ site.data.contacts.study_abroad_approver.name }} @ [{{ site.data.contacts.study_abroad_approver.email }}](mailto:{{ site.data.contacts.study_abroad_approver.email }}). Email him with details about the course (such as a website describing the course). If you're a BACS student he will email the BACS Program Director with his decision after he evaluates the course.
 * For BACS students seeking approval for an __Integration Elective__, email [bacsdirector@virginia.edu](mailto:bacsdirector@virginia.edu) with details about the course. See note below about BACS students and DocuSign forms.
-* __Note about BACS students and the DocuSign form:__ The College now requires the BACS Program Director to sign the DocuSign form and no one else, and this leads to a few issues. First, the Director is not the person in CS who evaluates and approves CS courses, so be sure to contact Prof. Reiss first and get his approval; this approval then needs to be passed along to the Director so they can sign the form.  Second, by signing the DocuSign form, the BACS Director is only approving the CS courses you list on your form. The non-CS courses will be evaluated and approved by the College after you submit the form, including exactly which course number a non-CS courses transfers as. Thus the BACS Director cannot say whether or not a non-CS course you list on the form will count for a requirement for general education, a minor or a second major. (If the Director does approve something as an integration elective, we'll accept it no matter number is used when it appears on your transcript.)
+* __Note about BACS students and the DocuSign form:__ The College now requires the BACS Program Director to sign the DocuSign form and no one else, and this leads to a few issues. First, the Director is not the person in CS who evaluates and approves CS courses, so be sure to contact Prof. {{ site.data.contacts.study_abroad_approver.last }} first and get his approval; this approval then needs to be passed along to the Director so they can sign the form.  Second, by signing the DocuSign form, the BACS Director is only approving the CS courses you list on your form. The non-CS courses will be evaluated and approved by the College after you submit the form, including exactly which course number a non-CS courses transfers as. Thus the BACS Director cannot say whether or not a non-CS course you list on the form will count for a requirement for general education, a minor or a second major. (If the Director does approve something as an integration elective, we'll accept it no matter number is used when it appears on your transcript.)
 
 
 ## Help with Internships / Career Planning
@@ -113,9 +132,9 @@ See the [SEAS page on Declaring a Major or Minor]( {{ site.data.externallinks.se
 
 ## Help with a 5th Year Masters / UVAccelerate
 
-The CS contact for this is [Prof. Brad Campbell](mailto:bjc8c@virginia.edu) and the website is [https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate](https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate).
+The CS contact for this is [Prof. {{ site.data.contacts.uvaccelerate_director.name }}](mailto:{{ site.data.contacts.uvaccelerate_director.email }}) and the website is [https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate](https://engineering.virginia.edu/future-grads/graduate-programs/uvaccelerate).
 
-For if you have CS-specific questions, please email [cs-UVAccelerate@virginia.edu](mailto:cs-UVAccelerate@virginia.edu) to reach all program directors and the CS office staff.  For more SEAS-related questions, please email the contacts on the UVAccelerate page.
+For if you have CS-specific questions, please email [{{ site.data.contacts.uvaccelerate_cs.email }}](mailto:{{ site.data.contacts.uvaccelerate_cs.email }}) to reach all program directors and the CS office staff.  For more SEAS-related questions, please email the contacts on the UVAccelerate page.
 
 ## Help with Taking a Graduate Course as an Undergrad
 

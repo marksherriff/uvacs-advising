@@ -1,7 +1,8 @@
 ---
 layout: default
-title: Course Information
-nav_order: 4
+title: Courses and Credit
+nav_order: 3
+has_children: true
 ---
 
 # Course Information
@@ -35,7 +36,7 @@ These courses have been approved and entered into SIS to count for each other in
 
 __UPDATES__
 
-* As of the 2024-2025 AY, APMA 3120 != STAT 3120 (per information from Jesse Rogers)
+* As of the 2024-2025 AY, APMA 3120 != STAT 3120 (per information from {{ site.data.contacts.seas_registrar.name }})
 
 ### Other SEAS Courses
 

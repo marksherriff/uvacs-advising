@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Undergrad - Spring 2025
-parent: Course Information
+parent: Courses and Credit
 nav_exclude: true
 ---
 

@@ -2,8 +2,10 @@
 last_reviewed: 2026-08-20
 layout: default
 title: BACS Information
-nav_order: 3.2
+parent: Programs
+nav_order: 2
 has_children: true
+summary: "BA in Computer Science (College of Arts & Sciences): requirements, integration electives, declaring."
 ---
 
 # BACS Information
@@ -40,7 +42,7 @@ In particular, students in Engineering are not allowed to declare the BA in Comp
 
 * [UVA BACS Degree Checklist]({{ site.data.externallinks.bacs_checklist}})
 * [UVA BACS Example Semester Schedule]({{ site.data.externallinks.bacs_example_schedule }})
-* [Course Prerequisite Chart]({{ baseurl }} /courses.html#prerequisite-chart)
+* [Course Prerequisite Chart]({{ baseurl }}/courses.html#cs-course-prerequisite-chart)
 
 For information on the "old" BACS degree requirements, see the bottom of this page.
 
@@ -64,9 +66,9 @@ All BACS majors must complete the following courses (20 credits):
 
 * [CS 2120 - Discrete Mathematics and Theory 1]({{ baseurl }}/courses.html#cs-2120-discrete-mathematics-and-theory-1) (Credits: 3)
 * [CS 2130 - Computer Systems and Organization 1]({{ baseurl }}/courses.html#cs-2130-computer-systems-and-organization-1) (Credits: 4)
-* [CS 3100 - Data Structures and Algorithms 2]({{ baseurl }}/courses.html#cs-2100-data-structures-and-algorithms-2) (Credits: 3)
-* [CS 3120 - Discrete Mathematics and Theory 2]({{ baseurl }}/courses.html#cs-2120-discrete-mathematics-and-theory-2) (Credits: 3)
-* [CS 3130 - Computer Systems and Organization 2]({{ baseurl }}/courses.html#cs-2130-computer-systems-and-organization-2) (Credits: 4)
+* [CS 3100 - Data Structures and Algorithms 2]({{ baseurl }}/courses.html#cs-3100-data-structures-and-algorithms-2) (Credits: 3)
+* [CS 3120 - Discrete Mathematics and Theory 2]({{ baseurl }}/courses.html#cs-3120-discrete-mathematics-and-theory-2) (Credits: 3)
+* [CS 3130 - Computer Systems and Organization 2]({{ baseurl }}/courses.html#cs-3130-computer-systems-and-organization-2) (Credits: 4)
 * [CS 3140 - Software Development Essentials]({{ baseurl }}/courses.html#cs-3140-software-development-essentials) (Credits: 3)
 
 
