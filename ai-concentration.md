@@ -65,6 +65,16 @@ Students must complete **one** of the following:
 - [MDST 3510 - Topics in Media Research](https://records.ureg.virginia.edu/preview_program.php?catoid=72&poid=11700#) — 3 credits
   - _Approved Topic:_ AI Policy and Society
 
+### Course Exception Petition
+
+To petition for a course to count that is not in any of these lists, please fill out the form below.
+
+<div style="text-align: center" markdown="1">
+
+[AI Concentration Elective Petition Form]({{site.data.externallinks.bacs_ai_elective_petition}}){: .btn .btn-blue}
+
+</div>
+
 
 ## BACS AI Concentration
 
